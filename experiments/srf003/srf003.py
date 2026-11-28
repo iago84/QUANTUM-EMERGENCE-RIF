@@ -47,7 +47,10 @@ def diffusion_distances(L: np.ndarray, sigma: float) -> np.ndarray:
     vals,vecs=eigh(L)
     z=vecs*np.exp(-sigma*np.maximum(vals,0))[None,:]
     norms=np.sum(z*z,axis=1); gram=z@z.T
-    return np.sqrt(np.maximum(norms[:,None]+norms[None,:]-2*gram,0))
+    distances=np.sqrt(np.maximum(norms[:,None]+norms[None,:]-2*gram,0))
+    # Self-distance is analytically zero; suppress floating-point cancellation.
+    np.fill_diagonal(distances,0.0)
+    return distances
 
 
 def return_probability(eigenvalues: np.ndarray, sigmas: np.ndarray) -> np.ndarray:
