@@ -1,4 +1,4 @@
-# RIF Research Checklist — 0.5.6
+# RIF Research Checklist — 0.6.1-dev
 
 ## Documentation
 - [x] H2 split into independently testable subclaims.
@@ -11,6 +11,10 @@
 - [x] Roadmap, decision records, bibliography and contribution guide.
 
 ## Code and validation
+- [x] SRF-011 finite relational carrier and named binary relations.
+- [x] SRF-011 relation composition, induced restriction and explicit bijective relabelling.
+- [x] SRF-011 static observer/readout candidate; readout remains supplied input.
+- [x] SRF-011 axiom register and circularity/limitations documented.
 - [x] SRF-002 finite scalar prototype.
 - [x] SRF-003 graph geometry/spectral prototype.
 - [x] SRF-004 DAG and relational clock with ambiguity bounds.
@@ -38,6 +42,10 @@
 - [ ] Add reproducible experiment metadata output.\n- [ ] Define a single relational state space and common dynamical/constraint formulation across SRF-002…009.\n- [ ] Audit dimensional constants, free parameters, degeneracies and empirical bounds.\n- [ ] Derive and preregister an independently testable RIF-specific quantitative prediction.
 
 ## Scientific gates
+- [ ] Generalize SRF-011 from binary to typed arbitrary-arity relations.
+- [ ] Define automorphism-based structural equivalence and quantify coarse-graining loss.
+- [ ] Test subsystem restriction and composition/gluing compatibility.
+- [ ] Derive observer/readout structure without supplying it externally, or record a no-go.
 - [ ] Operational definition and measure for information.
 - [ ] Observer and operational clock construction derived from internal model.
 - [ ] Geometry reconstruction without target geometry encoded in inputs.
