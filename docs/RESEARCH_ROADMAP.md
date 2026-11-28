@@ -13,14 +13,18 @@ The programme is sequential: downstream modules depend on earlier mathematical s
 | SRF-008 | Electromagnetism | Gauge-consistent Maxwell limit | Specification |
 | SRF-009 | Relativity/gravity | Minkowski/Lorentz and weak-field GR reference benchmarks; emergence pending | Benchmark prototype |
 | SRF-010 | Integration | Dependency/status/prediction audit implemented; unified dynamics and independent predictions pending | Partial implementation |
+| SRF-011 | Informational primitives | Finite typed relational substrate, composition, restriction, relabelling and observer-readout candidate | Initial mathematical prototype; ontology not selected |
 
 ## Priority order
+0. SRF-011: generalize typed relational structures, test automorphism/coarse-graining invariants, and seek a non-circular observer/readout construction. Keep physical interpretations gated.
 1. Extend SRF-004 to random causal sets, clock noise/drift and clock-system correlations.
 2. Strengthen SRF-005 with nonlinear coordinate-invariance and conditioning tests.
 3. Turn SRF-006 benchmarks into acceptance tests for a separately derived RIF state/amplitude model; do not assume Born rule.
 4. Consolidate SRF-002/003 analytic benchmarks and scaling.
 5. Keep SRF-007…009 as benchmark targets until their structures are derived from RIF primitives.
 6. SRF-010 currently audits dependency bookkeeping and prediction completeness; it does not demonstrate physical compatibility or produce a prediction.\n7. Avoid a unification narrative before evidence gates pass.
+
+SRF-011: well-defined relational primitives, composition/restriction consistency, isomorphism invariance and observer/readout circularity audit. Current status: finite binary prototype; no physical emergence result.
 
 ## Exit gates
 SRF-002: stable stationary solutions and sensitivity analysis.
