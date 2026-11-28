@@ -2,7 +2,7 @@
 
 **Relational Informational Framework (RIF)**  
 Research programme: emergent quantum physics, relational geometry and unified physical correspondence.  
-Documentation baseline: 0.5.4 · SRF-007 Bell benchmark increment  
+Documentation baseline: 0.5.5 · SRF-008 gauge benchmark increment  
 Status: exploratory research programme; no claim of experimentally validated new physics.
 
 ## Central hypothesis H2
@@ -20,7 +20,7 @@ H2 is a hypothesis, not an established result. Its propositions are separated in
 | SRF-005 | Symplectic structure and action | 2-form checks and linear coordinate-covariance tests |
 | SRF-006 | Quantum correspondence | Standard-QM benchmark oracle; RIF derivation pending |
 | SRF-007 | Entanglement, Bell and no-signalling | Singlet benchmark oracle for CHSH and no-signalling; RIF derivation pending |
-| SRF-008 | Electromagnetic emergence | Research specification |
+| SRF-008 | Electromagnetic emergence | Compact-U(1) lattice gauge oracle; Maxwell emergence pending |
 | SRF-009 | Relativity and gravity | Research specification |
 | SRF-010 | Integration and predictions | Research specification |
 
@@ -34,6 +34,6 @@ pytest -q
 ```
 
 ## Scientific discipline
-Every claim is labelled as definition, postulate, conjecture, mathematical derivation, numerical result, empirical compatibility, independent validation or rejected/no-go. Numerical tests validate implementations, not the physical truth of H2. SRF-006 and SRF-007 are standard-physics benchmark oracles, not RIF derivations.
+Every claim is labelled as definition, postulate, conjecture, mathematical derivation, numerical result, empirical compatibility, independent validation or rejected/no-go. Numerical tests validate implementations, not the physical truth of H2. SRF-006…008 currently contain standard-physics benchmark oracles, not RIF derivations.
 
 See docs/RESEARCH_METHOD.md, docs/EVIDENCE_AND_FALSIFICATION.md and docs/RESEARCH_ROADMAP.md.
