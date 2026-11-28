@@ -2,7 +2,7 @@
 
 **Relational Informational Framework (RIF)**  
 Research programme: emergent quantum physics, relational geometry and unified physical correspondence.  
-Documentation baseline: 0.5.0 · SRF-004 clock-model increment  
+Documentation baseline: 0.5.2 · SRF-004 clock and SRF-005 covariance increments  
 Status: exploratory research programme; no claim of experimentally validated new physics.
 
 ## Central hypothesis H2
@@ -17,7 +17,7 @@ H2 is a hypothesis, not an established result. Its propositions are separated in
 | SRF-002 | Static relational configurations | Finite scalar prototype |
 | SRF-003 | Relational geometry | Graph/spectral prototype |
 | SRF-004 | Causal order and operational clocks | DAG utilities, relational clock with ambiguity bounds, exhaustive small-poset validation |
-| SRF-005 | Symplectic structure and action | Finite-dimensional 2-form checks |
+| SRF-005 | Symplectic structure and action | 2-form checks, linear coordinate pullback and symplectic-map validation |
 | SRF-006 | Quantum correspondence | Research specification |
 | SRF-007 | Entanglement, Bell and no-signalling | Research specification |
 | SRF-008 | Electromagnetic emergence | Research specification |
@@ -33,15 +33,7 @@ python -m experiments.srf003.srf003 --sizes 32 64 128
 pytest -q
 ```
 
-## Repository map
-- docs/: ontology, mathematics, research method, glossary, assumptions ledger, validation matrix, SRF specifications and roadmap.
-- experiments/: numerical prototypes SRF-002…SRF-005.
-- tests/: automated mathematical and numerical checks.
-- references/: starting bibliography.
-- research_log/: dated decisions and experiment outcomes.
-- .github/workflows/: automated pytest workflow.
-
 ## Scientific discipline
-Every claim is labelled as definition, postulate, conjecture, mathematical derivation, numerical result, empirical compatibility, independent validation or rejected/no-go. A graph simulation does not establish that the universe is a graph, that physical time is unreal, that light is information, or that Planck's constant emerges.
+Every claim is labelled as definition, postulate, conjecture, mathematical derivation, numerical result, empirical compatibility, independent validation or rejected/no-go. Numerical tests validate implementations, not the physical truth of H2.
 
 See docs/RESEARCH_METHOD.md, docs/EVIDENCE_AND_FALSIFICATION.md and docs/RESEARCH_ROADMAP.md. Reproducibility and explicit no-go results are first-class outputs.
