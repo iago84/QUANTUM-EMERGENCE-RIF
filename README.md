@@ -2,13 +2,13 @@
 
 **Relational Informational Framework (RIF)**  
 Research programme: emergent quantum physics, relational geometry and unified physical correspondence.  
-Documentation baseline: 0.5.5 · SRF-008 gauge benchmark increment  
+Documentation baseline: 0.5.6 · SRF-009 relativity benchmark increment  
 Status: exploratory research programme; no claim of experimentally validated new physics.
 
 ## Central hypothesis H2
 Fundamental reality may be represented by an unbounded informational structure whose total configuration is static, while internal relations admit descriptions that observers interpret as change, motion and duration. Spatial and informational unboundedness are separate conjectures. Electromagnetic light is a possible emergent manifestation to be investigated, not identified by definition with information.
 
-H2 is a hypothesis, not an established result. Its propositions are separated in docs/ONTOLOGY_AND_H2.md.
+H2 is a hypothesis, not an established result. Its propositions are separated in `docs/ONTOLOGY_AND_H2.md`.
 
 ## Research sequence
 
@@ -21,7 +21,7 @@ H2 is a hypothesis, not an established result. Its propositions are separated in
 | SRF-006 | Quantum correspondence | Standard-QM benchmark oracle; RIF derivation pending |
 | SRF-007 | Entanglement, Bell and no-signalling | Singlet benchmark oracle for CHSH and no-signalling; RIF derivation pending |
 | SRF-008 | Electromagnetic emergence | Compact-U(1) lattice gauge oracle; Maxwell emergence pending |
-| SRF-009 | Relativity and gravity | Research specification |
+| SRF-009 | Relativity and gravity | Minkowski/Lorentz and weak-field GR benchmark; RIF derivation pending |
 | SRF-010 | Integration and predictions | Research specification |
 
 ## Quick start
@@ -34,6 +34,6 @@ pytest -q
 ```
 
 ## Scientific discipline
-Every claim is labelled as definition, postulate, conjecture, mathematical derivation, numerical result, empirical compatibility, independent validation or rejected/no-go. Numerical tests validate implementations, not the physical truth of H2. SRF-006…008 currently contain standard-physics benchmark oracles, not RIF derivations.
+Every claim is labelled as definition, postulate, conjecture, mathematical derivation, numerical result, empirical compatibility, independent validation or rejected/no-go. Numerical tests validate implementations, not the physical truth of H2. SRF-006…009 currently contain standard-physics benchmark oracles, not RIF derivations.
 
-See docs/RESEARCH_METHOD.md, docs/EVIDENCE_AND_FALSIFICATION.md and docs/RESEARCH_ROADMAP.md.
+See `docs/RESEARCH_METHOD.md`, `docs/EVIDENCE_AND_FALSIFICATION.md` and `docs/RESEARCH_ROADMAP.md`.
