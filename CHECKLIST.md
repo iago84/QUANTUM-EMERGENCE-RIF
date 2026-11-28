@@ -16,9 +16,9 @@
 - [x] SRF-004 DAG and relational clock with ambiguity bounds.
 - [x] SRF-004 exhaustive linear-extension comparison for labelled posets up to four nodes (5,196 assertions).
 - [x] SRF-005 2-form algebra, linear coordinate pullback and symplectic-map checks.
-- [x] SRF-006 standard-QM reference benchmarks: normalization, Born probabilities, two-path interference and unitarity.
+- [x] SRF-006 standard-QM reference benchmarks: normalization, Born probabilities, two-path interference intensities and unitarity.
 - [x] Local complete test suite: 40 passed.
-- [x] GitHub Actions on main: workflow runs 21–24 passed after numerical self-distance correction; run 25/26 pending for latest tests.
+- [x] GitHub Actions on main: 40 passed on latest full-suite run.
 - [ ] Add larger random-poset and causal-set benchmarks.
 - [ ] Model clock drift, noise, finite resolution and back-reaction.
 - [ ] Couple internal clock readings to independent system observables.
