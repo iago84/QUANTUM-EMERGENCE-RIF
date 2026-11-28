@@ -1,5 +1,15 @@
 # RIF Research Log
 
+## 2026-11-28 — SRF-008 compact-U(1) gauge benchmark
+- Added periodic 2D link-phase gauge transformations, oriented plaquette angles, Wilson action and weak-field quadratic approximation.
+- Added tests for plaquette/action gauge invariance, constant gauge transformations and the small-field limit.
+- This imposes compact-U(1) lattice gauge structure as a reference target; it does not derive electromagnetism or photons from RIF/H2.
+
+## 2026-11-28 — SRF-007 CI verification
+- GitHub Actions on Python 3.12 with NumPy 2.5.5 completed the expanded suite: 47 passed.
+- The singlet joint-distribution, CHSH and no-signalling benchmark oracle passed its remote CI checks.
+- This confirms software consistency of the reference implementation, not a RIF derivation or new physical result.
+
 ## 2026-11-28 — SRF-007 Bell/CHSH reference oracle
 - Added standard spin-singlet joint probabilities for projective measurements along unit 3D directions.
 - Added correlation, marginal, CHSH and no-signalling residual calculations.
@@ -40,8 +50,3 @@
 
 ## Entry template
 Date / experiment / decision; commit; question; claim class; model and assumptions; command/environment/seed; results; uncertainty/limitations; failed checks; decision and next step.
-
-## 2026-11-28 — SRF-007 CI verification
-- GitHub Actions on Python 3.12 with NumPy 2.5.5 completed the expanded suite: 47 passed.
-- The singlet joint-distribution, CHSH and no-signalling benchmark oracle passed its remote CI checks.
-- This confirms software consistency of the reference implementation, not a RIF derivation or new physical result.
