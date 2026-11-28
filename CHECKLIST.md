@@ -20,7 +20,7 @@
 - [x] SRF-007 standard-QM singlet oracle: joint probabilities, CHSH and no-signalling checks.
 - [x] SRF-008 compact-U(1) lattice gauge oracle: gauge transformations, plaquette invariance and Wilson action.
 - [x] Local complete test suite: 52 passed.
-- [x] GitHub Actions: 47 passed on SRF-007 suite; SRF-008 CI pending.
+- [x] GitHub Actions: 52 passed on the SRF-008 suite (Python 3.12 / NumPy 2.5.5).
 - [ ] Add larger random-poset and causal-set benchmarks.
 - [ ] Model clock drift, noise, finite resolution and back-reaction.
 - [ ] Couple internal clock readings to independent system observables.
