@@ -19,7 +19,7 @@ def test_grid_shape_and_symmetry():
 def test_diffusion_distance_is_symmetric_nonnegative():
     D=diffusion_distances(laplacian(cycle_adjacency(10)),.8)
     assert np.allclose(D,D.T) and np.all(D>=0)
-    assert np.allclose(np.diag(D),0,atol=1e-8)
+    assert np.array_equal(np.diag(D),np.zeros(D.shape[0]))
 
 
 def test_relabeling_preserves_spectrum():
