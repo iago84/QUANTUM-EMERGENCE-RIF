@@ -1,4 +1,4 @@
-# RIF Research Checklist — 0.5.0
+# RIF Research Checklist — 0.5.1
 
 ## Documentation
 - [x] H2 split into independently testable subclaims.
@@ -14,11 +14,14 @@
 - [x] SRF-002 finite scalar prototype.
 - [x] SRF-003 graph geometry/spectral prototype.
 - [x] SRF-004 DAG cycle detection, closure/reduction, chain and interval diagnostics.
-- [x] SRF-004 explicit clock calibration scaffold (not emergent time).
-- [x] SRF-005 finite-dimensional 2-form skew-symmetry/rank/closure checks.
-- [x] Local combined test suite: 21 passed.
+- [x] SRF-004 relational clock readings with lower/upper bounds for incomparable events.
+- [x] SRF-004 external tick calibration explicitly separated from relational order.
+- [x] SRF-004 exhaustive comparison against all linear extensions for labelled posets up to four nodes (5,196 assertions).
+- [x] Local complete test suite: 30 passed.
 - [ ] Verify GitHub Actions workflow on remote branch.
-- [ ] Add property-based random DAG tests and independent closure/reduction benchmark.
+- [ ] Add larger random-poset and causal-set benchmarks.
+- [ ] Model clock drift, noise, finite resolution and back-reaction.
+- [ ] Couple internal clock readings to independent system observables.
 - [ ] Validate SRF-003 spectral-dimension estimator against analytic graph families.
 - [ ] Add symplectic conditioning and coordinate-transformation invariance tests.
 - [ ] Add reproducible experiment metadata output.
