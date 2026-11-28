@@ -22,7 +22,7 @@
 - [x] SRF-009 special-relativity oracle: Minkowski interval, arbitrary Lorentz boosts, invariance and proper time.
 - [x] SRF-009 weak-field GR reference metric and static-clock-rate approximation (PPN gamma explicitly supplied).
 - [x] Local complete test suite: 63 passed.
-- [ ] GitHub Actions: SRF-009 full-suite verification pending.
+- [x] GitHub Actions run 71: 63 passed on Python 3.12 / NumPy 2.5.5.
 - [ ] Add larger random-poset and causal-set benchmarks.
 - [ ] Model clock drift, noise, finite resolution and back-reaction.
 - [ ] Couple internal clock readings to independent system observables.
