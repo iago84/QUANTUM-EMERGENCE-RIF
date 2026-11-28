@@ -80,7 +80,10 @@ def diffusion_distance_matrix(laplacian: np.ndarray, diffusion_scale: float) -> 
     vals, vecs = eigh(laplacian)
     z = vecs * np.sqrt(np.exp(-2 * diffusion_scale * np.maximum(vals, 0)))[None, :]
     norms, gram = np.sum(z*z, axis=1), z @ z.T
-    return np.sqrt(np.maximum(norms[:, None] + norms[None, :] - 2*gram, 0))
+    distances = np.sqrt(np.maximum(norms[:, None] + norms[None, :] - 2*gram, 0))
+    # The self-distance is exactly zero; enforce it to remove cancellation noise.
+    np.fill_diagonal(distances, 0.0)
+    return distances
 
 
 def main():
