@@ -1,16 +1,19 @@
 # RIF Research Log
 
-## 2026-11-28 — SRF-006 standard quantum benchmark oracle
-- Added finite-dimensional state normalization, reference Born probabilities, coherent/incoherent two-path interference, unitarity residual and unitary evolution utilities.
-- Added tests for normalization, positivity/sum rule, constructive/destructive interference, phase dependence and unitary evolution.
-- The reference Born function explicitly assumes the standard Born rule; it is a benchmark oracle, not a derivation from RIF.
-- Local complete suite: 40 tests passed.
+## 2026-11-28 — SRF-007 Bell/CHSH reference oracle
+- Added standard spin-singlet joint probabilities for projective measurements along unit 3D directions.
+- Added correlation, marginal, CHSH and no-signalling residual calculations.
+- Added tests for normalization, perfect anti-correlation, uniform marginals, Tsirelson-bound settings and no-signalling.
+- This is a standard-QM oracle assuming the singlet state and Born rule, not a derivation from RIF/H2.
 
-## 2026-11-28 — Numerical portability correction
-- GitHub Actions with NumPy 2.5.5 exposed floating-point cancellation in the diagonal of spectral diffusion-distance matrices (mathematically exact self-distance zero).
-- Enforced the exact zero diagonal in SRF-002 and SRF-003 and strengthened regression assertions to require exact self-distance zeros.
-- GitHub Actions workflow runs after the correction passed for both module code updates.
-- This was a numerical robustness issue, not a change to the physical model.
+## 2026-11-28 — SRF-006 standard quantum benchmark oracle
+- Added finite-dimensional state normalization, reference Born probabilities, coherent/incoherent two-path intensities, phase-sensitive interference, unitarity residual and unitary evolution.
+- The reference Born function explicitly assumes the standard Born rule; it is a benchmark oracle, not a derivation from RIF.
+- The full local suite before SRF-007 contained 40 passing tests.
+
+## 2026-11-28 — SRF-006 CI verification
+- GitHub Actions executed the complete suite on Python 3.12 with NumPy 2.5.5: 40 passed.
+- The portability fix for exact diffusion self-distances and the SRF-006 benchmark oracle passed in the remote CI environment.
 
 ## 2026-11-28 — SRF-005 coordinate-covariance checks
 - Added pullback of a supplied constant 2-form under invertible linear coordinate maps: Omega' = J^T Omega J.
@@ -37,7 +40,3 @@
 
 ## Entry template
 Date / experiment / decision; commit; question; claim class; model and assumptions; command/environment/seed; results; uncertainty/limitations; failed checks; decision and next step.
-
-## 2026-11-28 — SRF-006 CI verification
-- GitHub Actions executed the complete suite on Python 3.12 with NumPy 2.5.5: 40 passed.
-- The portability fix for exact diffusion self-distances and the SRF-006 benchmark oracle both pass in the remote CI environment.
