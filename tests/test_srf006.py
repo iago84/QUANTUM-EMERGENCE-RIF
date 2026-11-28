@@ -28,15 +28,15 @@ def test_born_benchmark_rejects_unnormalized_state():
 def test_two_path_constructive_and_destructive_interference():
     constructive = two_path_interference(1.0 + 0j, 1.0 + 0j)
     destructive = two_path_interference(1.0 + 0j, -1.0 + 0j)
-    assert np.isclose(constructive["coherent_probability"], 4.0)
+    assert np.isclose(constructive["coherent_intensity"], 4.0)
     assert np.isclose(constructive["interference_term"], 2.0)
-    assert np.isclose(destructive["coherent_probability"], 0.0)
+    assert np.isclose(destructive["coherent_intensity"], 0.0)
     assert np.isclose(destructive["interference_term"], -2.0)
 
 
 def test_complex_phase_controls_interference_term():
     result = two_path_interference(1.0 + 0j, 1.0j)
-    assert np.isclose(result["coherent_probability"], 2.0)
+    assert np.isclose(result["coherent_intensity"], 2.0)
     assert np.isclose(result["interference_term"], 0.0)
 
 
