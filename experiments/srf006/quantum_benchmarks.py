@@ -41,7 +41,7 @@ def standard_born_probabilities(state: np.ndarray, atol: float = 1e-10) -> np.nd
 
 
 def two_path_interference(amplitude_a: complex, amplitude_b: complex) -> dict[str, float]:
-    """Return coherent/incoherent two-path probabilities and their cross term."""
+    """Return coherent/incoherent two-path intensities and their cross term."""
     a, b = complex(amplitude_a), complex(amplitude_b)
     values = np.asarray([a.real, a.imag, b.real, b.imag], dtype=float)
     if not np.all(np.isfinite(values)):
@@ -49,8 +49,8 @@ def two_path_interference(amplitude_a: complex, amplitude_b: complex) -> dict[st
     coherent = float(abs(a + b) ** 2)
     incoherent = float(abs(a) ** 2 + abs(b) ** 2)
     return {
-        "coherent_probability": coherent,
-        "incoherent_probability": incoherent,
+        "coherent_intensity": coherent,
+        "incoherent_intensity": incoherent,
         "interference_term": coherent - incoherent,
     }
 
