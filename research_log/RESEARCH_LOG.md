@@ -90,3 +90,11 @@
 - GitHub Actions run 71 on Python 3.12 / NumPy 2.5.5 completed successfully: 63 passed in 0.70s.
 - The full remote suite includes the new Lorentzian and weak-field regression tests.
 - This verifies the reference implementation only; no RIF/H2 emergence claim is validated.\n\n## 2026-11-28 — SRF-010 integration audit baseline 0.6.0\n- Added typed claim statuses, dependency-first ordering, missing-dependency/cycle detection and prediction-specification completeness checks.\n- Added conservative default ledger for H2a–H2f and SRF-002…009; benchmark outputs remain N1 and do not promote physical hypotheses.\n- Documented unresolved bridges: operational information/observer, clock-to-Lorentzian geometry, symplectic-to-quantum derivation, gauge/gravity common dynamics and continuum limits.\n- No RIF-specific quantitative prediction is currently ready; no numerical deviation was invented without a derived model.\n- Local complete suite: 71 passed. GitHub Actions run 83 on Python 3.12 / NumPy 2.5.5 passed: 71 tests in 0.55s.\n- SRF-010 is a partial integration-audit implementation, not a unified physical theory.\n
+
+## 2026-11-28 — SRF-011 finite relational primitives
+
+- Introduced a finite carrier with named binary relations as a neutral mathematical baseline.
+- Implemented endpoint/name validation, existential composition, induced restriction, bijective relabelling, coarse degree profiles and a static subsystem/readout candidate.
+- Added ten tests; full local suite: 81 passed.
+- No physical time, geometry, probability, energy, causal order, consciousness, quantum law or gauge field is derived. The observer readout is supplied as input; H2b remains a postulate.
+- Next gates: arbitrary-arity relations, automorphism equivalence, coarse-graining loss, restriction/gluing compatibility and non-circular observer construction or no-go.
