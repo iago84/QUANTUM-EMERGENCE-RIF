@@ -19,7 +19,7 @@
 - [x] SRF-006 standard-QM reference benchmarks: normalization, Born probabilities, two-path interference intensities and unitarity.
 - [x] SRF-007 standard-QM singlet oracle: joint probabilities, CHSH and no-signalling checks.
 - [x] Local complete test suite: 47 passed.
-- [x] GitHub Actions on main: 40 passed on the preceding complete suite; SRF-007 CI pending.
+- [x] GitHub Actions on main: 47 passed on the SRF-007 benchmark suite (Python 3.12 / NumPy 2.5.5).
 - [ ] Add larger random-poset and causal-set benchmarks.
 - [ ] Model clock drift, noise, finite resolution and back-reaction.
 - [ ] Couple internal clock readings to independent system observables.
