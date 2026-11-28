@@ -12,7 +12,7 @@ The programme is sequential: downstream modules depend on earlier mathematical s
 | SRF-007 | Bell/no-signalling | Bipartite correlation model | Specification |
 | SRF-008 | Electromagnetism | Gauge-consistent Maxwell limit | Specification |
 | SRF-009 | Relativity/gravity | Minkowski/Lorentz and weak-field GR reference benchmarks; emergence pending | Benchmark prototype |
-| SRF-010 | Integration | Unified assumptions and independent predictions | Specification |
+| SRF-010 | Integration | Dependency/status/prediction audit implemented; unified dynamics and independent predictions pending | Partial implementation |
 
 ## Priority order
 1. Extend SRF-004 to random causal sets, clock noise/drift and clock-system correlations.
@@ -20,7 +20,7 @@ The programme is sequential: downstream modules depend on earlier mathematical s
 3. Turn SRF-006 benchmarks into acceptance tests for a separately derived RIF state/amplitude model; do not assume Born rule.
 4. Consolidate SRF-002/003 analytic benchmarks and scaling.
 5. Keep SRF-007…009 as benchmark targets until their structures are derived from RIF primitives.
-6. Avoid a unification narrative before evidence gates pass.
+6. SRF-010 currently audits dependency bookkeeping and prediction completeness; it does not demonstrate physical compatibility or produce a prediction.\n7. Avoid a unification narrative before evidence gates pass.
 
 ## Exit gates
 SRF-002: stable stationary solutions and sensitivity analysis.
