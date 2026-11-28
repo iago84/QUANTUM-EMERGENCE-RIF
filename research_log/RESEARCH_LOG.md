@@ -50,3 +50,8 @@
 
 ## Entry template
 Date / experiment / decision; commit; question; claim class; model and assumptions; command/environment/seed; results; uncertainty/limitations; failed checks; decision and next step.
+
+## 2026-11-28 — SRF-008 CI verification
+- GitHub Actions on Python 3.12 with NumPy 2.5.5 completed the expanded suite: 52 passed.
+- The compact-U(1) lattice gauge transformations, plaquette invariance and Wilson-action checks passed.
+- This validates the reference implementation only; the gauge structure is imposed, not derived from RIF/H2.
