@@ -10,7 +10,7 @@ The programme is sequential: downstream modules depend on earlier mathematical s
 | SRF-005 | Symplectic structure/action | Candidate 2-form checks and coordinate covariance | Algebraic prototype |
 | SRF-006 | Quantum correspondence | Standard-QM benchmark oracle; RIF derivation pending | Benchmark prototype |
 | SRF-007 | Bell/no-signalling | Singlet joint distribution, CHSH and no-signalling oracle | Benchmark prototype |
-| SRF-008 | Electromagnetism | Gauge-consistent Maxwell limit | Specification |
+| SRF-008 | Electromagnetism | Compact-U(1) lattice gauge oracle; Maxwell emergence pending | Gauge benchmark |
 | SRF-009 | Relativity/gravity | Lorentzian and gravitational limit | Specification |
 | SRF-010 | Integration | Unified assumptions and independent predictions | Specification |
 
@@ -19,9 +19,10 @@ The programme is sequential: downstream modules depend on earlier mathematical s
 2. Strengthen SRF-005 with nonlinear coordinate-invariance and conditioning tests.
 3. Derive SRF-006 state/amplitude structure independently of the benchmark oracle.
 4. Use SRF-007 as a Bell acceptance suite; add finite-sample noise and explicitly list Bell assumptions.
-5. Consolidate SRF-002/003 analytic benchmarks and scaling.
-6. Keep SRF-008/009 as research designs until prerequisites pass.
-7. Avoid a unification narrative before evidence gates pass.
+5. Extend SRF-008 from compact lattice gauge kinematics to continuum Maxwell dynamics, sources and Lorentzian wave propagation without assuming them in the input.
+6. Consolidate SRF-002/003 analytic benchmarks and scaling.
+7. Keep SRF-009 as a research design until prerequisites pass.
+8. Avoid a unification narrative before evidence gates pass.
 
 ## Exit gates
 SRF-002: stable stationary solutions and sensitivity analysis.
