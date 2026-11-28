@@ -1,4 +1,4 @@
-# RIF Research Checklist — 0.5.4
+# RIF Research Checklist — 0.5.5
 
 ## Documentation
 - [x] H2 split into independently testable subclaims.
@@ -18,8 +18,9 @@
 - [x] SRF-005 2-form algebra, linear coordinate pullback and symplectic-map checks.
 - [x] SRF-006 standard-QM reference benchmarks: normalization, Born probabilities, two-path interference intensities and unitarity.
 - [x] SRF-007 standard-QM singlet oracle: joint probabilities, CHSH and no-signalling checks.
-- [x] Local complete test suite: 47 passed.
-- [x] GitHub Actions on main: 47 passed on the SRF-007 benchmark suite (Python 3.12 / NumPy 2.5.5).
+- [x] SRF-008 compact-U(1) lattice gauge oracle: gauge transformations, plaquette invariance and Wilson action.
+- [x] Local complete test suite: 52 passed.
+- [x] GitHub Actions: 47 passed on SRF-007 suite; SRF-008 CI pending.
 - [ ] Add larger random-poset and causal-set benchmarks.
 - [ ] Model clock drift, noise, finite resolution and back-reaction.
 - [ ] Couple internal clock readings to independent system observables.
@@ -28,6 +29,8 @@
 - [ ] Derive symplectic structure from relational primitives, or document no-go.
 - [ ] Derive quantum and Bell rules from RIF primitives; benchmark oracles alone are not derivations.
 - [ ] Add finite-sample/detector-noise Bell simulations.
+- [ ] Derive U(1) gauge structure and Maxwell continuum limit from RIF.
+- [ ] Add 3+1D lattice, Lorentzian dynamics, wave and polarization benchmarks.
 - [ ] Add reproducible experiment metadata output.
 
 ## Scientific gates
