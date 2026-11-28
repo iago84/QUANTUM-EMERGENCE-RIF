@@ -1,4 +1,4 @@
-# RIF Research Checklist — 0.5.3
+# RIF Research Checklist — 0.5.4
 
 ## Documentation
 - [x] H2 split into independently testable subclaims.
@@ -17,15 +17,17 @@
 - [x] SRF-004 exhaustive linear-extension comparison for labelled posets up to four nodes (5,196 assertions).
 - [x] SRF-005 2-form algebra, linear coordinate pullback and symplectic-map checks.
 - [x] SRF-006 standard-QM reference benchmarks: normalization, Born probabilities, two-path interference intensities and unitarity.
-- [x] Local complete test suite: 40 passed.
-- [x] GitHub Actions on main: 40 passed on latest full-suite run.
+- [x] SRF-007 standard-QM singlet oracle: joint probabilities, CHSH and no-signalling checks.
+- [x] Local complete test suite: 47 passed.
+- [x] GitHub Actions on main: 40 passed on the preceding complete suite; SRF-007 CI pending.
 - [ ] Add larger random-poset and causal-set benchmarks.
 - [ ] Model clock drift, noise, finite resolution and back-reaction.
 - [ ] Couple internal clock readings to independent system observables.
 - [ ] Validate SRF-003 spectral-dimension estimator against analytic graph families.
 - [ ] Add nonlinear symplectic coordinate transformations and conditioning tests.
 - [ ] Derive symplectic structure from relational primitives, or document no-go.
-- [ ] Derive quantum rules from RIF primitives; benchmark oracle alone is not a derivation.
+- [ ] Derive quantum and Bell rules from RIF primitives; benchmark oracles alone are not derivations.
+- [ ] Add finite-sample/detector-noise Bell simulations.
 - [ ] Add reproducible experiment metadata output.
 
 ## Scientific gates
@@ -35,7 +37,7 @@
 - [ ] Controlled continuum/scaling limits.
 - [ ] Symplectic structure/action derivation or no-go.
 - [ ] Quantum probability/interference derivation or no-go.
-- [ ] Bell/CHSH and no-signalling validation.
+- [ ] Bell/CHSH and no-signalling derivation or no-go.
 - [ ] Maxwell/gauge correspondence.
 - [ ] Lorentzian/gravitational correspondence.
 - [ ] Novel quantitative prediction and independent test.
