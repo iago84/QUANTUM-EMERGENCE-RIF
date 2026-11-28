@@ -22,7 +22,7 @@ H2 is a hypothesis, not an established result. Its propositions are separated in
 | SRF-007 | Entanglement, Bell and no-signalling | Singlet benchmark oracle for CHSH and no-signalling; RIF derivation pending |
 | SRF-008 | Electromagnetic emergence | Compact-U(1) lattice gauge oracle; Maxwell emergence pending |
 | SRF-009 | Relativity and gravity | Minkowski/Lorentz and weak-field GR benchmark; RIF derivation pending |
-| SRF-010 | Integration and predictions | Research specification |
+| SRF-010 | Integration and predictions | Dependency/status/prediction audit implemented; unified dynamics and novel predictions pending |
 
 ## Quick start
 
