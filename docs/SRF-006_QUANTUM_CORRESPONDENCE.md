@@ -1,12 +1,21 @@
 # SRF-006 — Quantum Correspondence
 
-Status: research specification; no quantum derivation completed.
+Status: standard-QM benchmark oracle implemented; no quantum derivation completed.
 
 ## Objective
 Recover quantum mechanics as an effective theory, including amplitudes, normalization, interference, observables, measurement statistics and the Born probability rule.
 
 ## Required structures
 A candidate state space and composition rule; complex or equivalent amplitude structure; inner product/probability metric; physical transformations; observables and measurement contexts; normalization and probability rule; composite systems and subsystem marginals.
+
+## Implemented benchmark oracle
+The finite-dimensional SRF-006 module provides:
+- state-vector normalization;
+- standard Born probabilities for an already normalized state;
+- coherent/incoherent two-path probabilities and phase-sensitive interference term;
+- unitarity residual and finite-dimensional unitary evolution.
+
+These are standard quantum-mechanics reference calculations. The Born benchmark explicitly assumes the Born rule. None of these functions derives amplitudes, complex numbers, unitarity or Born probabilities from RIF/H2.
 
 ## Work packages
 1. Define states and physical equivalence.
