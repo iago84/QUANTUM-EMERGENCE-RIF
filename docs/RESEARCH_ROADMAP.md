@@ -7,19 +7,19 @@ The programme is sequential: downstream modules depend on earlier mathematical s
 | SRF-002 | Static relational configurations | Finite scalar prototype | Prototype |
 | SRF-003 | Relational geometry | Graph metrics/spectral diagnostics | Exploratory prototype |
 | SRF-004 | Causal order and clocks | DAG utilities and relational-clock bounds; physical clock remains open | Mathematical prototype |
-| SRF-005 | Symplectic structure/action | Candidate 2-form and dimensional audit | Prototype checks |
-| SRF-006 | Quantum correspondence | State/probability/interference derivation | Specification |
+| SRF-005 | Symplectic structure/action | Candidate 2-form checks and coordinate covariance | Algebraic prototype |
+| SRF-006 | Quantum correspondence | Standard-QM benchmark oracle; RIF derivation pending | Benchmark prototype |
 | SRF-007 | Bell/no-signalling | Bipartite correlation model | Specification |
 | SRF-008 | Electromagnetism | Gauge-consistent Maxwell limit | Specification |
 | SRF-009 | Relativity/gravity | Lorentzian and gravitational limit | Specification |
 | SRF-010 | Integration | Unified assumptions and independent predictions | Specification |
 
 ## Priority order
-1. Validate SRF-004 clock bounds against finite-poset linear extensions — completed through four nodes.
-2. Extend SRF-004 to random causal sets, clock noise/drift and clock-system correlations.
-3. Strengthen SRF-005 with coordinate-invariance and conditioning tests.
+1. Extend SRF-004 to random causal sets, clock noise/drift and clock-system correlations.
+2. Strengthen SRF-005 with nonlinear coordinate-invariance and conditioning tests.
+3. Turn SRF-006 benchmarks into acceptance tests for a separately derived RIF state/amplitude model; do not assume Born rule.
 4. Consolidate SRF-002/003 analytic benchmarks and scaling.
-5. Keep SRF-006…009 as research designs until prerequisites pass.
+5. Keep SRF-007…009 as research designs until prerequisites pass.
 6. Avoid a unification narrative before evidence gates pass.
 
 ## Exit gates
