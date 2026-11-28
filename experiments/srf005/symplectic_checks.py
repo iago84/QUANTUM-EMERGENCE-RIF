@@ -31,3 +31,37 @@ def exterior_derivative_2form(derivatives: np.ndarray) -> np.ndarray:
 
 def is_closed_2form(derivatives: np.ndarray, atol: float = 1e-10) -> bool:
     return bool(np.allclose(exterior_derivative_2form(derivatives), 0.0, atol=atol))
+
+
+def pullback_constant_2form(matrix: np.ndarray, jacobian: np.ndarray) -> np.ndarray:
+    """Pull back a constant 2-form under x = J y: Ω' = J.T @ Ω @ J."""
+    omega = np.asarray(matrix, dtype=float)
+    jac = np.asarray(jacobian, dtype=float)
+    if omega.ndim != 2 or omega.shape[0] != omega.shape[1]:
+        raise ValueError("2-form matrix must be square")
+    if jac.shape != omega.shape:
+        raise ValueError("Jacobian must be square and match the 2-form dimension")
+    if not np.all(np.isfinite(omega)) or not np.all(np.isfinite(jac)):
+        raise ValueError("matrices must contain only finite values")
+    if np.linalg.matrix_rank(jac) != jac.shape[0]:
+        raise ValueError("coordinate Jacobian must be invertible")
+    return jac.T @ omega @ jac
+
+
+def is_symplectic_transformation(
+    omega: np.ndarray, jacobian: np.ndarray, atol: float = 1e-10
+) -> bool:
+    """Check whether J preserves the supplied form: J.T Ω J = Ω."""
+    omega = np.asarray(omega, dtype=float)
+    jac = np.asarray(jacobian, dtype=float)
+    if omega.ndim != 2 or omega.shape[0] != omega.shape[1]:
+        raise ValueError("2-form matrix must be square")
+    if jac.shape != omega.shape:
+        raise ValueError("Jacobian must match the 2-form dimension")
+    if not validate_constant_2form(omega, atol=atol)["non_degenerate"]:
+        raise ValueError("omega must be a non-degenerate constant 2-form")
+    if not np.all(np.isfinite(jac)):
+        raise ValueError("Jacobian must contain only finite values")
+    if np.linalg.matrix_rank(jac) != jac.shape[0]:
+        return False
+    return bool(np.allclose(jac.T @ omega @ jac, omega, atol=atol))
