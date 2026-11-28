@@ -85,3 +85,8 @@
 - Added regression tests for metric invariance, determinant, interval invariance, timelike/null/spacelike handling, subluminal boosts and weak-field limits.
 - Local complete suite: 63 passed. Remote CI verification remains pending.
 - These are standard SR/GR benchmark equations imposed as targets. No Lorentz symmetry, metric, equivalence principle, Einstein equation, PPN parameter or gravity is derived from RIF/H2.
+
+## 2026-11-28 — SRF-009 CI verification
+- GitHub Actions run 71 on Python 3.12 / NumPy 2.5.5 completed successfully: 63 passed in 0.70s.
+- The full remote suite includes the new Lorentzian and weak-field regression tests.
+- This verifies the reference implementation only; no RIF/H2 emergence claim is validated.
