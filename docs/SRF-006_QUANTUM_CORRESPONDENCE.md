@@ -12,7 +12,7 @@ A candidate state space and composition rule; complex or equivalent amplitude st
 The finite-dimensional SRF-006 module provides:
 - state-vector normalization;
 - standard Born probabilities for an already normalized state;
-- coherent/incoherent two-path probabilities and phase-sensitive interference term;
+- coherent/incoherent two-path intensities and phase-sensitive interference term;
 - unitarity residual and finite-dimensional unitary evolution.
 
 These are standard quantum-mechanics reference calculations. The Born benchmark explicitly assumes the Born rule. None of these functions derives amplitudes, complex numbers, unitarity or Born probabilities from RIF/H2.
