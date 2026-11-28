@@ -1,4 +1,4 @@
-# RIF Research Checklist — 0.5.2
+# RIF Research Checklist — 0.5.3
 
 ## Documentation
 - [x] H2 split into independently testable subclaims.
@@ -13,19 +13,19 @@
 ## Code and validation
 - [x] SRF-002 finite scalar prototype.
 - [x] SRF-003 graph geometry/spectral prototype.
-- [x] SRF-004 DAG cycle detection, closure/reduction, chain and interval diagnostics.
-- [x] SRF-004 relational clock readings with lower/upper bounds for incomparable events.
-- [x] SRF-004 exhaustive comparison against all linear extensions for labelled posets up to four nodes (5,196 assertions).
-- [x] SRF-005 skew-symmetry, non-degeneracy and closure checks.
-- [x] SRF-005 linear coordinate pullback and symplectic-transformation checks.
-- [x] Local complete test suite: 34 passed.
-- [ ] Verify GitHub Actions workflow on remote branch.
+- [x] SRF-004 DAG and relational clock with ambiguity bounds.
+- [x] SRF-004 exhaustive linear-extension comparison for labelled posets up to four nodes (5,196 assertions).
+- [x] SRF-005 2-form algebra, linear coordinate pullback and symplectic-map checks.
+- [x] SRF-006 standard-QM reference benchmarks: normalization, Born probabilities, two-path interference and unitarity.
+- [x] Local complete test suite: 40 passed.
+- [x] GitHub Actions on main: workflow runs 21–24 passed after numerical self-distance correction; run 25/26 pending for latest tests.
 - [ ] Add larger random-poset and causal-set benchmarks.
 - [ ] Model clock drift, noise, finite resolution and back-reaction.
 - [ ] Couple internal clock readings to independent system observables.
 - [ ] Validate SRF-003 spectral-dimension estimator against analytic graph families.
 - [ ] Add nonlinear symplectic coordinate transformations and conditioning tests.
 - [ ] Derive symplectic structure from relational primitives, or document no-go.
+- [ ] Derive quantum rules from RIF primitives; benchmark oracle alone is not a derivation.
 - [ ] Add reproducible experiment metadata output.
 
 ## Scientific gates
