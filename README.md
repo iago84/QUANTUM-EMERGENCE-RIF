@@ -2,7 +2,7 @@
 
 **Relational Informational Framework (RIF)**  
 Research programme: emergent quantum physics, relational geometry and unified physical correspondence.  
-Documentation baseline: 0.5.6 · SRF-009 relativity benchmark increment  
+Documentation baseline: 0.6.1-dev · SRF-011 relational-primitives increment  
 Status: exploratory research programme; no claim of experimentally validated new physics.
 
 ## Central hypothesis H2
@@ -23,6 +23,7 @@ H2 is a hypothesis, not an established result. Its propositions are separated in
 | SRF-008 | Electromagnetic emergence | Compact-U(1) lattice gauge oracle; Maxwell emergence pending |
 | SRF-009 | Relativity and gravity | Minkowski/Lorentz and weak-field GR benchmark; RIF derivation pending |
 | SRF-010 | Integration and predictions | Dependency/status/prediction audit implemented; unified dynamics and novel predictions pending |
+| SRF-011 | Informational primitives | Finite relational substrate and observer-readout candidate; physical interpretation pending |
 
 ## Quick start
 
@@ -36,4 +37,4 @@ pytest -q
 ## Scientific discipline
 Every claim is labelled as definition, postulate, conjecture, mathematical derivation, numerical result, empirical compatibility, independent validation or rejected/no-go. Numerical tests validate implementations, not the physical truth of H2. SRF-006…009 currently contain standard-physics benchmark oracles, not RIF derivations.
 
-See `docs/RESEARCH_METHOD.md`, `docs/EVIDENCE_AND_FALSIFICATION.md` and `docs/RESEARCH_ROADMAP.md`.
+See `docs/RESEARCH_METHOD.md`, `docs/EVIDENCE_AND_FALSIFICATION.md`  `docs/RESEARCH_ROADMAP.md` and `docs/SRF-011_INFORMATIONAL_PRIMITIVES.md`.
