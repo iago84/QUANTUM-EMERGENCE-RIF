@@ -1,11 +1,18 @@
 # RIF Research Log
 
+## 2026-11-28 — SRF-004 relational clock model
+- Added a relational clock as a distinguished chain of tick-events embedded in a finite causal partial order.
+- Defined event readings and elapsed-tick counts as lower/upper bounds. Incomparable events are not forced into a total order.
+- Separated dimensionless relational tick counts from conversion to conventional units, which requires external empirical calibration.
+- Exhaustively compared bounds with every compatible linear extension for all labelled posets up to four nodes: 5,196 checks passed.
+- Full local suite: 30 tests passed.
+- This is a finite mathematical result about the algorithm, not evidence that physical duration or time emerges from H2.
+
 ## 2026-11-28 — SRF-004 and SRF-005 computational foundations
 - Implemented finite DAG validation, topological bookkeeping, transitive closure/reduction, longest-chain lengths and interval cardinality.
-- Added explicit clock calibration object to expose external calibration assumptions; it does not derive time.
+- Added explicit clock calibration scaffold to expose external calibration assumptions; it does not derive time.
 - Implemented finite-dimensional 2-form skew-symmetry, non-degeneracy and closure checks.
-- Added tests for SRF-004 and SRF-005. Local complete suite: 21 tests passed.
-- These are mathematical utilities and validation scaffolds, not physical emergence results.
+- Added tests for SRF-004 and SRF-005.
 
 ## 2026-11-28 — Documentation expansion 0.5.0
 - Split H2 into informational description, static totality, relational change, spatial unboundedness, informational unboundedness and light correspondence.
