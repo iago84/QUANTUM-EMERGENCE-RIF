@@ -35,7 +35,7 @@
 - [ ] Add 3+1D lattice, Lorentzian dynamics, wave and polarization benchmarks.
 - [ ] Derive Lorentzian signature, invariant speed and Lorentz transformations from RIF primitives.
 - [ ] Derive gravitational dynamics/field equations or document a no-go; compare independent predictions with observational bounds.
-- [ ] Add reproducible experiment metadata output.
+- [ ] Add reproducible experiment metadata output.\n- [ ] Define a single relational state space and common dynamical/constraint formulation across SRF-002…009.\n- [ ] Audit dimensional constants, free parameters, degeneracies and empirical bounds.\n- [ ] Derive and preregister an independently testable RIF-specific quantitative prediction.
 
 ## Scientific gates
 - [ ] Operational definition and measure for information.
