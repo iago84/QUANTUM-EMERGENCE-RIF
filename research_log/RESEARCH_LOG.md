@@ -37,3 +37,7 @@
 
 ## Entry template
 Date / experiment / decision; commit; question; claim class; model and assumptions; command/environment/seed; results; uncertainty/limitations; failed checks; decision and next step.
+
+## 2026-11-28 — SRF-006 CI verification
+- GitHub Actions executed the complete suite on Python 3.12 with NumPy 2.5.5: 40 passed.
+- The portability fix for exact diffusion self-distances and the SRF-006 benchmark oracle both pass in the remote CI environment.
