@@ -13,6 +13,11 @@ def test_laplacian_properties():
     assert np.allclose(L @ np.ones(16), 0)
 
 
+def test_constant_vector_is_zero_mode():
+    L = cycle_laplacian(12, 0.7)
+    assert np.allclose(L @ np.ones(12), 0.0)
+
+
 def test_gradient_matches_finite_difference():
     cfg = SRFConfig(n_nodes=8)
     L, J = cycle_laplacian(8, cfg.coupling), np.zeros(8)
