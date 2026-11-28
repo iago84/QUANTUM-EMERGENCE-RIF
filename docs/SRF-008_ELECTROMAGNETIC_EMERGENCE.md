@@ -1,16 +1,21 @@
 # SRF-008 — Electromagnetic Emergence
 
-Status: research specification; no electromagnetic derivation completed.
+Status: compact-U(1) lattice gauge benchmark implemented; no electromagnetic derivation completed.
 
 ## Objective
 Derive electromagnetic gauge fields and radiation as effective descriptions of deeper relational/informational structure, if possible.
 
-## Target
+## Continuum target
 Recover an effective gauge potential A_mu and field strength
 \[
 F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu,
 \]
 then Maxwell equations in a declared continuum regime, metric signature, unit convention and source model. Gauge redundancy must be identified.
+
+## Implemented reference benchmark
+A finite periodic 2D compact-U(1) lattice module provides link-phase gauge transformations, oriented plaquette angles, the Wilson plaquette action and its weak-field quadratic approximation. Tests verify gauge invariance of plaquette observables/action and the small-field expansion.
+
+This benchmark imposes U(1) link variables and gauge transformations by construction. It does not derive U(1), Maxwell equations, Lorentzian spacetime, propagating electromagnetic waves, polarization or photons from RIF/H2. It is a kinematic reference target only.
 
 ## Work packages
 1. Identify relational variables mapping to a connection/potential.
