@@ -2,7 +2,7 @@
 
 **Relational Informational Framework (RIF)**  
 Research programme: emergent quantum physics, relational geometry and unified physical correspondence.  
-Documentation baseline: 0.5.2 · SRF-004 clock and SRF-005 covariance increments  
+Documentation baseline: 0.5.3 · SRF-006 benchmark increment  
 Status: exploratory research programme; no claim of experimentally validated new physics.
 
 ## Central hypothesis H2
@@ -16,9 +16,9 @@ H2 is a hypothesis, not an established result. Its propositions are separated in
 |---|---|---|
 | SRF-002 | Static relational configurations | Finite scalar prototype |
 | SRF-003 | Relational geometry | Graph/spectral prototype |
-| SRF-004 | Causal order and operational clocks | DAG utilities, relational clock with ambiguity bounds, exhaustive small-poset validation |
-| SRF-005 | Symplectic structure and action | 2-form checks, linear coordinate pullback and symplectic-map validation |
-| SRF-006 | Quantum correspondence | Research specification |
+| SRF-004 | Causal order and operational clocks | Relational clock with ambiguity bounds and exhaustive small-poset validation |
+| SRF-005 | Symplectic structure and action | 2-form checks and linear coordinate-covariance tests |
+| SRF-006 | Quantum correspondence | Standard-QM benchmark oracle; RIF derivation pending |
 | SRF-007 | Entanglement, Bell and no-signalling | Research specification |
 | SRF-008 | Electromagnetic emergence | Research specification |
 | SRF-009 | Relativity and gravity | Research specification |
@@ -34,6 +34,6 @@ pytest -q
 ```
 
 ## Scientific discipline
-Every claim is labelled as definition, postulate, conjecture, mathematical derivation, numerical result, empirical compatibility, independent validation or rejected/no-go. Numerical tests validate implementations, not the physical truth of H2.
+Every claim is labelled as definition, postulate, conjecture, mathematical derivation, numerical result, empirical compatibility, independent validation or rejected/no-go. Numerical tests validate implementations, not the physical truth of H2. The SRF-006 benchmark code deliberately assumes standard quantum rules and does not claim to derive them.
 
-See docs/RESEARCH_METHOD.md, docs/EVIDENCE_AND_FALSIFICATION.md and docs/RESEARCH_ROADMAP.md. Reproducibility and explicit no-go results are first-class outputs.
+See docs/RESEARCH_METHOD.md, docs/EVIDENCE_AND_FALSIFICATION.md and docs/RESEARCH_ROADMAP.md.
