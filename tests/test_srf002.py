@@ -36,7 +36,7 @@ def test_diffusion_distance_properties():
     D = diffusion_distance_matrix(cycle_laplacian(12, 1), .8)
     assert np.allclose(D, D.T)
     assert np.all(D >= 0)
-    assert np.allclose(np.diag(D), 0, atol=1e-8)
+    assert np.array_equal(np.diag(D), np.zeros(D.shape[0]))
 
 
 def test_invalid_size():
